@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #6f63da, #504e69, #384458);
+  color: white;
+  scroll-behavior: smooth;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.hero > a{
+  color:white;
+}
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  background: rgba(244, 243, 247, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #00c6ff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0072ff;
+}
+
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  background: black;
+}
+
+.image{
+  width:100px;
+  height:100px;
+  display:flex;
+  border-radius:15px;
+}
+
+.abt{
+   align-items:center;
+}
+
+
+.social a {
+  margin: 10px;
+  font-size: 28px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #0077b5;  /* LinkedIn blue effect */
+}
+
+.input{
+  border-radius:5px;
+  margin:2px;
+}
